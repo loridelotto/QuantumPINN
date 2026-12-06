@@ -1,0 +1,22 @@
+[project]
+name = "quantumpinn"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "loridelotto", email = "lorenzo.delotto@mail.polimi.it" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pennylane>=0.45.1",
+    "torch>=2.15.0",
+]
+
+[project.scripts]
+quantumpinn = "quantumpinn:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
